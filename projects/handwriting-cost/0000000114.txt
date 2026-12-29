@@ -1,0 +1,11 @@
+A handwritten page is often romanticized as a warmer, more authentic way to think. The stronger claim is narrower: a handwritten page is a physical record of a decision process, and that record has costs — ink, space, scanning, time — and benefits that do not reduce neatly to those costs.
+
+Consider a lecturer's diagram revised by hand. A line is redrawn, a label changed, an arrow moved. Each change leaves a residue: the old line faint beneath the new, the crossed-out word still legible if you look. A scanned slide, however polished, presents only the final state. The revision may have happened in the original file, but the slide carries no evidence of it. This is not a moral failing of slides. It is a difference in what the medium preserves.
+
+The difference is cost. To remove a mark on paper, you must cover, smear, or scrape, and each action leaves something. A deletion key can remove a paragraph without a trace. The pen makes revision visible and therefore slow; the keyboard makes revision cheap and therefore often invisible. Neither is universally better. A novelist may want the invisible revision. An engineer reviewing a design may want the visible one.
+
+Now the typist case, which makes the same point without a lecturer's diagram. Someone drafting an email writes a first sentence that reads badly, deletes it, and types a second. On the screen, the first sentence leaves no mark. In a printed draft, it might leave a struck-through line and a smaller correction beside it. The typist's revision happened too; it simply did not leave a residue. The page, if it is paper, cannot keep what the keyboard dropped.
+
+So the useful question is not whether handwriting is better than typing. It is what a medium makes cheap to change and expensive to hide. When the process matters, the mark's residue is the point. When only the conclusion matters, the clean copy is the point. Choosing between them is a practical decision, not a matter of taste.
+
+I keep returning to one image: a page with a struck-through word and a smaller word written beside it. The correction is not a failure of the draft. It is the draft admitting that it was made by someone.
